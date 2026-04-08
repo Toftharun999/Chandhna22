@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAPTURE | On-Demand Travel Photographers</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #ffffff;
+      color: #111;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .btn {
+      background: #000;
+      color: white;
+      padding: 12px 28px;
+      border-radius: 40px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #000;
+      color: #000;
+      padding: 10px 26px;
+      border-radius: 40px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .section {
+      padding: 80px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    h3 {
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 0;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 800;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #333;
+    }
+
+    .hero {
+      padding: 40px 0 60px;
+    }
+
+    .hero-grid {
+      display: flex;
+      gap: 48px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .hero-content {
+      flex: 1;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 32px;
+      margin-top: 40px;
+    }
+
+    .card {
+      padding: 28px;
+      background: #f8f8f8;
+      border-radius: 24px;
+    }
+
+    .steps {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-top: 48px;
+    }
+
+    .step {
+      flex: 1;
+      text-align: center;
+      padding: 24px;
+      background: #f8f8f8;
+      border-radius: 24px;
+    }
+
+    .step-number {
+      background: #000;
+      color: white;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 1.4rem;
+      margin: 0 auto 16px;
+    }
+
+    .financial-box {
+      background: #000;
+      color: white;
+      border-radius: 32px;
+      padding: 48px;
+      text-align: center;
+    }
+
+    .ask-box {
+      background: #fef9e6;
+      border-radius: 32px;
+      padding: 48px;
+      text-align: center;
+    }
+
+    footer {
+      background: #fafafa;
+      padding: 48px 0;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 2.2rem; }
+      h2 { font-size: 1.8rem; }
+      .navbar { flex-direction: column; gap: 16px; }
+      .section { padding: 50px 0; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="navbar">
+    <div class="logo">📸 CAPTURE</div>
+    <div class="nav-links">
+      <a href="#">How it works</a>
+      <a href="#">For photographers</a>
+      <a href="#">Pricing</a>
+    </div>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <span style="background: #f0f0f0; padding: 6px 14px; border-radius: 40px; font-size: 0.85rem;">🚀 Launching in London</span>
+        <h1 style="margin-top: 20px;">Capture the Other Side of Your Journey</h1>
+        <p style="font-size: 1.2rem; color: #555; margin: 20px 0;">On-demand travel photographers & videographers — professional content, fixed pricing, delivered fast.</p>
+        <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+          <a href="#" class="btn">Book a creator →</a>
+          <a href="#" class="btn-outline">Become a photographer</a>
+        </div>
+      </div>
+      <div style="flex: 0.8; background: linear-gradient(135deg, #f5f5f5, #fff); border-radius: 32px; padding: 40px; text-align: center;">
+        <div style="font-size: 4rem;">📷✨</div>
+        <p><strong>Your travel memories,<br>professionally captured</strong></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="container">
+    <h2>Capturing travel content is broken</h2>
+    <p style="font-size: 1.1rem; color: #555; margin-bottom: 40px;">Expensive, unreliable, no quality guarantee — until now.</p>
+    <div class="grid-3">
+      <div class="card">
+        <div style="font-size: 2.5rem;">🎯</div>
+        <h3>Vetted professionals</h3>
+        <p>Top-rated travel & portrait photographers, background-checked.</p>
+      </div>
+      <div class="card">
+        <div style="font-size: 2.5rem;">💰</div>
+        <h3>Fixed transparent pricing</h3>
+        <p>No hidden fees. Know the exact cost before booking.</p>
+      </div>
+      <div class="card">
+        <div style="font-size: 2.5rem;">⚡</div>
+        <h3>Fast content delivery</h3>
+        <p>Receive edited photos straight to your inbox within 48 hours.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="container">
+    <h2 style="text-align: center;">How it works</h2>
+    <div class="steps">
+      <div class="step"><div class="step-number">1</div><h3>Choose your city</h3><p>London & major UK destinations</p></div>
+      <div class="step"><div class="step-number">2</div><h3>Book a creator</h3><p>Browse portfolios & pick your style</p></div>
+      <div class="step"><div class="step-number">3</div><h3>Shoot</h3><p>Meet at iconic London spots</p></div>
+      <div class="step"><div class="step-number">4</div><h3>Receive content</h3><p>Get your gallery link + rights</p></div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="container">
+    <div style="display: flex; gap: 48px; flex-wrap: wrap;">
+      <div style="flex: 1;">
+        <h2>Built for Modern Travellers</h2>
+        <p style="margin: 20px 0;">Solo adventurers, couples, influencers, and families — get magazine-worthy memories.</p>
+        <ul style="list-style: none;">
+          <li>✓ 4K video & raw photo options</li>
+          <li>✓ Same-day edits available</li>
+          <li>✓ 100% satisfaction guarantee</li>
+        </ul>
+      </div>
+      <div style="flex: 1; background: #f8f8f8; border-radius: 32px; padding: 32px; text-align: center;">
+        <p><strong>Why now?</strong></p>
+        <div style="display: flex; justify-content: space-between; margin-top: 20px;">
+          <div>🚀 Creator economy booming</div>
+          <div>📱 Visual-first social media</div>
+          <div>🔥 Demand for content > ever</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="container">
+    <div style="text-align: center; max-width: 700px; margin: 0 auto;">
+      <h2>Market Opportunity</h2>
+      <p style="font-size: 1.2rem;">Millions of travellers. One need.</p>
+      <p style="margin-top: 20px;">The global travel photography market is massive and untapped. No single platform connects travellers with local pros — until CAPTURE.</p>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="container">
+    <h2 style="text-align: center;">Business Model</h2>
+    <div class="grid-3">
+      <div class="card" style="text-align: center;">
+        <div style="font-size: 2rem;">20-30%</div>
+        <p><strong>Commission per booking</strong></p>
+        <p>Platform fee on every session</p>
+      </div>
+      <div class="card" style="text-align: center;">
+        <div style="font-size: 2rem;">⭐</div>
+        <p><strong>Premium Creator Listings</strong></p>
+        <p>Featured profiles for more visibility</p>
+      </div>
+      <div class="card" style="text-align: center;">
+        <div style="font-size: 2rem;">🔄</div>
+        <p><strong>Subscriptions</strong></p>
+        <p>Monthly plans for frequent travellers</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="container">
+    <div class="financial-box">
+      <h2 style="color: white;">Scalable Growth</h2>
+      <div style="display: flex; justify-content: center; gap: 48px; flex-wrap: wrap; margin: 32px 0;">
+        <div><strong style="font-size: 1.5rem;">£100-150</strong><br>Avg booking</div>
+        <div><strong style="font-size: 1.5rem;">20-30%</strong><br>Commission</div>
+      </div>
+      <div style="display: flex; justify-content: center; gap: 48px; flex-wrap: wrap;">
+        <div>Year 1: £50K</div>
+        <div>Year 2: £250K</div>
+        <div>Year 3: £1M+</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="container">
+    <div class="ask-box">
+      <h2>We're raising to build & scale CAPTURE</h2>
+      <p style="margin: 20px 0;">Platform development • London launch & UK expansion • Marketing & user acquisition</p>
+      <a href="#" class="btn">View investor deck →</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <p>© 2025 CAPTURE — Capture the other side of your journey</p>
+    <p style="margin-top: 12px; font-size: 0.85rem;">hello@capture.app | London, UK</p>
+  </div>
+</footer>
+
+</body>
+</html>
